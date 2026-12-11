@@ -23,8 +23,20 @@ them here. To fix or add a skill, open an issue or a pull request on magda-core.
 
 ## Install the skills
 
-Use the tag that matches your MAGDA version. A skill can use tools that older versions do not
-have.
+Each folder in `skills/` is one skill. Copy the folders into your host's skills folder:
+
+| Host | Skills folder |
+|---|---|
+| Claude Code | `~/.claude/skills/` |
+| Codex | `~/.codex/skills/` |
+
+Use the tag that matches your MAGDA version, such as `v1.2.3`. A skill can use tools that older
+versions do not have. The `main` branch follows the latest stable release.
+
+```bash
+git clone --depth 1 --branch v1.2.3 https://github.com/Conceptual-Machines/magda-skills.git
+cp -R magda-skills/skills/* ~/.claude/skills/
+```
 
 ## License
 
